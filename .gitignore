@@ -1,0 +1,18 @@
+# MetaScript build artifacts
+out/
+*.o
+*.o.cfp
+
+# Example deploy artifacts
+bootstrap
+build/
+.sst/
+node_modules/
+bun.lock
+response.json
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
